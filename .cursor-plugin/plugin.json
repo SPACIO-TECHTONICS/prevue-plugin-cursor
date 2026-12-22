@@ -1,0 +1,14 @@
+{
+  "name": "prevue",
+  "version": "1.2.0",
+  "description": "Review Revit (.rvt), Rhino (.3dm), SketchUp (.skp), IFC, DXF, DWG, and GLB models live in Prevue. Run clash detection, clearance checks, quantity takeoffs, section cuts, and BCF/PDF markup exports.",
+  "author": {
+    "name": "Spacio Techtonics",
+    "url": "https://prevue.spaciotechtonics.info"
+  },
+  "homepage": "https://github.com/SPACIO-TECHTONICS/prevue-mcp#readme",
+  "repository": "https://github.com/SPACIO-TECHTONICS/prevue-plugin-cursor",
+  "license": "GPL-3.0",
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
